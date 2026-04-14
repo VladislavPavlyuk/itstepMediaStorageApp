@@ -1,0 +1,24 @@
+## Build output
+bin/
+obj/
+
+## User-specific files
+*.user
+*.rsuser
+*.suo
+
+## IDE folders/files
+.vs/
+.vscode/
+
+## Logs
+*.log
+
+## Environment/secrets
+.env
+.env.*
+
+## Temporary/backup files
+*.tmp
+*.bak
+*.Backup.tmp

@@ -1,0 +1,16 @@
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Media Player</title>
+</head>
+<body>
+    <h1>Media Player</h1>
+    <video src="@ViewBag.Url" controls style="max-width:100%;height:auto"></video>
+    <p>Expires on: @ViewBag.ExpiresOn</p>
+</body>
+</html>
